@@ -1,6 +1,6 @@
 ### 이 프로젝트는 학습을 제공하기 위한 샘플입니다.
 
-<img src = './5ec08fe81e37c5dbddf353081a0df47a.jpg' width='80%' height='80%'>
+<img src = '5ec08fe81e37c5dbddf353081a0df47a.jpg' width='80%' height='80%'>
 
 ---
 
