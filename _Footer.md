@@ -1,6 +1,6 @@
 ### 이 프로젝트는 학습을 제공하기 위한 샘플입니다.
 
-<img src = 'https://github.com/esuel83/hello_world/blob/main/5ec08fe81e37c5dbddf353081a0df47a.jpg?raw=true' width='80%' height='80%'>
+<img src = 'https://github.com/esuel83/hello_world/blob/main/hPfGnN4eBzFWxJGw7Ic7zQEyDL.jpg?raw=true' width='80%' height='80%'>
 
 ---
 
