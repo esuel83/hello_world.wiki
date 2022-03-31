@@ -1,4 +1,4 @@
 ### 도움말
 * [가이드](http://guides.github.com)
-* [사용자 도움말](http://user.guides.github.com)
-* [개발자 도움말](http://develop.guides.com)
+* [소개](https://docs.github.com/en/get-started/quickstart/hello-world)
+* [개발자](https://docs.github.com/en/developers)
