@@ -1,5 +1,4 @@
-
-### HELP
-* [프로젝트 소개](http://hostname.com/hello-world/intro)
-* [사용 가이드](http://hostname.com/hello-world/userguide)
-* [개발 가이드](http://hostname.com/hello-world/developguide)
+### 도움말
+* [가이드](http://guides.github.com)
+* [사용자 도움말](http://user.guides.github.com)
+* [개발자 도움말](http://develop.guides.com)
